@@ -1,5 +1,5 @@
 replicaCount: 1
 image:
-  tag: "0.2.0"
+  tag: "0.1.0"
 dbSecret:
   name: demo-app-db
