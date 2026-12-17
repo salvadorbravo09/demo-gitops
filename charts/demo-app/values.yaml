@@ -1,0 +1,21 @@
+replicaCount: 1 # número de réplicas del Deployment
+
+image:
+  repository: ghcr.io/salvadorbravo09/demo-app
+  tag: ""            # sin valor por defecto, a propósito
+
+containerPort: 8000
+
+service:
+  port: 80
+
+dbSecret:
+  name: ""           # si se informa, se inyecta DB_PASSWORD desde ese Secret
+  key: DB_PASSWORD
+
+resources:
+  requests:
+    cpu: 25m
+    memory: 64Mi
+  limits:
+    memory: 256Mi

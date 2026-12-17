@@ -1,0 +1,11 @@
+replicaCount: 2
+image:
+  tag: "0.1.0"
+dbSecret:
+  name: demo-app-db
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    memory: 512Mi
